@@ -1,0 +1,305 @@
+body{
+    background: rgb(66, 127, 167);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    transition: 3s ease;
+}
+h1{
+    color: white;
+    text-align: center;
+    font-size: 40px ;
+    padding: 20px;
+   position: relative;
+   top: 17rem;
+   left: 31rem;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.sol{
+    position: relative;
+    left: -29rem;
+    top: 4rem;
+    background: yellow;
+    height: 10rem;
+    width: 10rem;
+    border-radius: 5rem;
+    box-shadow: 0rem 0rem 3rem rgb(255, 255, 0);
+    animation: zoomsol 2.6s infinite;
+}
+@keyframes zoomsol {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+.nuvem{
+    position: relative;
+    top: 10rem;
+    left: -12rem;
+    background: rgb(255, 255, 255);
+    width: 13%;
+    height: 3rem;
+    border-radius: 50rem;
+    animation: moverNuvem 10s linear infinite;
+
+
+
+
+ .bola1{
+    background: rgb(255, 255, 255);
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    position: relative;
+    top: -2.1rem;
+    left: -1rem;
+ }
+ .bola2{
+    background: rgb(255, 255, 255);
+    width: 7rem;
+    height: 7rem;
+    border-radius: 50%;
+    position: relative;
+    top: -9rem;
+    left: 2rem;
+ }
+ .bola3{
+    background: rgb(255, 255, 255);
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    position: relative;
+    top: -14em;
+    left: 8rem;
+ }
+
+
+
+}
+@keyframes moverNuvem{
+    0% {
+        transform: translateX(70vw); 
+    }
+    100% {
+        transform: translateX(-70vw); 
+    }
+}
+.nuvem2{
+    position: relative;
+    top: 2rem;
+    left: 3rem;
+    background: rgb(255, 255, 255);
+    width: 13%;
+    height: 3rem;
+    border-radius: 50rem;
+    animation: moverNuvem2 12s linear infinite;
+
+
+
+
+ .bola1{
+    background: rgb(255, 255, 255);
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    position: relative;
+    top: -2.1rem;
+    left: -1rem;
+ }
+ .bola2{
+    background: rgb(255, 255, 255);
+    width: 7rem;
+    height: 7rem;
+    border-radius: 50%;
+    position: relative;
+    top: -9rem;
+    left: 2rem;
+ }
+ .bola3{
+    background: rgb(255, 255, 255);
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    position: relative;
+    top: -14em;
+    left: 8rem;
+ }
+
+
+
+}
+@keyframes moverNuvem2{
+    0% {
+        transform: translateX(100vw); 
+    }
+    100% {
+        transform: translateX(-100vw); 
+    }
+}
+.verHoras{
+    position: relative;
+    top: 23rem;
+    left: -33rem;
+    
+
+    input{
+        border: none;
+        width: 200px;
+        height: 40px;
+        font-size: 18px;
+        padding-left: 10px;
+        border-radius: 2rem;
+        cursor: pointer;
+    }
+    .envio{
+        border: none;
+        width: 200px;
+        height: 40px;
+        font-size: 18px;
+        padding-left: 10px;
+        border-radius: 2rem;
+        cursor: pointer;
+    }
+    .envio{
+       transition: background-color 0.3s ease;
+    }
+    .envio:hover{
+        background-color: rgb(220, 215, 215);
+    }
+}
+.sol-dia{
+    position: relative;
+    left: -29rem;
+    top: 4rem;
+    background: yellow;
+    height: 10rem;
+    width: 10rem;
+    border-radius: 5rem;
+    box-shadow: 0rem 0rem 3rem rgb(255, 255, 0);
+    animation: zoomsol 2.6s infinite;
+}
+@keyframes zoomsol {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+/* Agora é a tarde  */
+
+.tarde{
+ 
+  background: rgb(243, 134, 46);
+  position: relative;
+  
+}
+.sol-tarde{
+   
+        position: relative;
+        left: -29rem;
+        top: 4rem;
+        background: yellow;
+        height: 10rem;
+        width: 10rem;
+        border-radius: 5rem;
+        box-shadow: 0rem 0rem 3rem rgb(255, 255, 0);
+        animation: zoomsol 2.6s infinite;
+    }
+    @keyframes zoomsol {
+        0% {
+            transform: scale(1);
+        }
+        50% {
+            transform: scale(1.1);
+        }
+        100% {
+            transform: scale(1);
+        }
+    
+    }
+
+/* aqui vai ser a noite  */
+
+.noite{
+
+  background: rgb(28, 28, 28);
+}
+.lua{
+    background-color: rgb(240, 255, 196);
+    height: 10rem;
+    width: 10rem;
+    border-radius: 50%;
+    position: relative;
+    right: 27rem;
+    top: 3rem;
+     box-shadow: -0.4rem 0rem 0.7rem rgb(240, 255, 196); 
+  
+    
+
+
+.bolinha{
+    background: rgb(28, 28, 28);
+    height: 7rem;
+    width: 7rem;
+    position: relative;
+    left: 5rem;
+    top: 2.5rem;
+    border-radius: 50%;
+  
+    
+    
+    
+}
+}
+.sol-dia {
+    animation: bolaEsquerda 5s linear ;
+}
+
+@keyframes bolaEsquerda {
+    0% {
+        transform: translateX(100vw);
+    }
+    100% {
+        transform: translateX(0vw);
+    }
+}
+
+.sol-tarde {
+    animation: bolaEsquerda 5s linear ;
+}
+
+@keyframes bolaEsquerda {
+    0% {
+        transform: translateX(100vw);
+    }
+    100% {
+        transform: translateX(0vw);
+    }
+}
+
+.lua {
+    animation: luaAnima 5s linear ;
+}
+
+@keyframes luaAnima {
+    0% {
+        transform: scale(0);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
